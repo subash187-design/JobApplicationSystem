@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Job Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            display: inline-block;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        input[type="text"], input[type="email"] {
+            width: 250px;
+            padding: 8px;
+            margin: 10px 0;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #28a745;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #218838;
+        }
+
+        a {
+            display: block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #007bff;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Add Job Application</h1>
+
+    <form action="AddApplicationServlet" method="post">
+        <label>Name:</label><br>
+        <input type="text" name="applicantname" required><br>
+
+        <label>Position:</label><br>
+        <input type="text" name="position" required><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br>
+
+        <label>Status:</label><br>
+        <input type="text" name="status" required><br>
+
+        <input type="submit" value="Add Application">
+    </form>
+
+    <a href="index.html">Back to Dashboard</a>
+
+</body>
+</html>
